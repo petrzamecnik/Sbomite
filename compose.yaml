@@ -1,0 +1,6 @@
+﻿services:
+  sbomite.api:
+    image: sbomite.api
+    build:
+      context: .
+      dockerfile: Sbomite.API/Dockerfile
